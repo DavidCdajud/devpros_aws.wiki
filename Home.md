@@ -36,3 +36,14 @@
 ### Video sustentación
 
 [Link](https://uniandes-my.sharepoint.com/:v:/g/personal/e_olierq_uniandes_edu_co/EUOx66aGcatDqmwfpFtSeXcBRT7fF0newx-B7fMEBv1R6w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=WOAbe9)
+
+***
+## Entrega 4
+
+### Documento de entrega
+
+[Link](https://uniandes-my.sharepoint.com/:b:/g/personal/ja_alarcon2_uniandes_edu_co/EXutBtFq1OJGsWoKkHUhDRsBar9cxKKql13qHokYkYKbEQ?e=FTLEbi)
+
+### Video sustentación
+
+[Link](https://uniandes-my.sharepoint.com/:v:/g/personal/e_olierq_uniandes_edu_co/ESYaZzsa98VNuhT-oGNUU7gBmWc4M87EpTmVg2fGJuS31Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=UZVMZv)
